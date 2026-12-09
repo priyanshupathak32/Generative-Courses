@@ -2,7 +2,7 @@
 
 Describe what you want to learn, get a full curriculum back — structured weeks, lessons, and quizzes, generated live and streamed to the browser as it's built.
 
-**Live demo:** https://generative-courses.vercel.app/
+**Live demo:** https://generative-courses.vercel.app/ — *sign-in is currently offline: the original Supabase project was shut down. Run your own copy with the steps below (about 5 minutes).*
 **Backend API:** https://generative-courses-api.onrender.com
 
 ![Generative Courses screenshot](docs/screenshot.png)
@@ -43,12 +43,14 @@ Everything is authenticated per-user — your courses are private to your accoun
 
 ## Running locally
 
+**Database (once):** create a free project at [supabase.com](https://supabase.com), then paste `supabase/schema.sql` into *SQL editor → Run*. Copy the project URL and anon key from *Project settings → API* into the backend and frontend `.env` files below.
+
 **Backend:**
 ```bash
 cd backend
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-# create .env with GROQ_API_KEY, SUPABASE_URL, SUPABASE_ANON_KEY, DATABASE_URL
+# create .env with GROQ_API_KEY, SUPABASE_URL, SUPABASE_ANON_KEY, DATABASE_URL (see backend/.env.example)
 uvicorn app.main:app --port 8000
 ```
 
