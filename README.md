@@ -35,7 +35,7 @@ Everything is authenticated per-user — your courses are private to your accoun
 
 | Layer | Choice |
 |---|---|
-| LLM | Groq (`llama-3.3-70b-versatile`), JSON mode |
+| LLM | Groq (`openai/gpt-oss-120b`), JSON mode |
 | Backend | FastAPI, Pydantic, `sse-starlette` |
 | Auth + DB | Supabase (Postgres + Auth + Row Level Security) |
 | Frontend | React (Vite), plain CSS (no framework) |

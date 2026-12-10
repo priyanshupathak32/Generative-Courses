@@ -8,7 +8,7 @@ load_dotenv()
 class Settings:
     def __init__(self):
         self.groq_api_key = self._require("GROQ_API_KEY")
-        self.groq_model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+        self.groq_model = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
         self.database_url = os.getenv("DATABASE_URL")
         self.max_generation_retries = int(os.getenv("MAX_GENERATION_RETRIES", "3"))
         self.supabase_url = self._require("SUPABASE_URL")
